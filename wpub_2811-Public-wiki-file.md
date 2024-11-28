@@ -1,2 +1,2 @@
-Hey, this is wiki file
+Hey, this is public wiki file
 aws - public - wiki file
